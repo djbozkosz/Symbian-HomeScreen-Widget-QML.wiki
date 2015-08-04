@@ -1,0 +1,1 @@
+Homescreen widget template for Symbian v5, Anna, Belle using Qt 4.7.4, QML, C++.
