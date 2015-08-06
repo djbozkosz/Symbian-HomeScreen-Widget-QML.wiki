@@ -1,4 +1,5 @@
 ## Description
+<img src="http://s21.postimg.org/gcakweiif/scr_95.jpg" alt="![Template dark - landscape" height="100" align="right">
 Homescreen widget template for Symbian v5, Anna, Belle using Qt 4.7.4, QML, C++.
 
 ## Features
