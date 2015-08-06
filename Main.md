@@ -19,6 +19,14 @@ Homescreen widget template for Symbian v5, Anna, Belle using Qt 4.7.4, QML, C++.
 * addded statusbar title
 * modified statusbar indicators layout
 
+**Symbian Capability**  
+Widget functions are built into shared library and for correct functionality must have application and widget library same capabilities. In bin folder are prepared libraries with following capabilities:
+
+* NetworkServices
+* NetworkServices, Location
+
+For adding new capabilities please use SisContents application: Open sis installer package and locate widget dll library. Then edit the capabilities and extract modified dll into your project.
+
 ## Images
 Widgets and application template:  
 <img src="http://s21.postimg.org/broehgyt3/scr_98.jpg" alt="Template widgets" width="200">
